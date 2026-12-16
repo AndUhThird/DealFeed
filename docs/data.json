@@ -1,7 +1,41 @@
 {
- "generated": "2026-12-16T05:03:59.998Z",
- "count": 85,
+ "generated": "2026-12-16T20:19:26.797Z",
+ "count": 84,
  "deals": [
+  {
+   "sector": "Other",
+   "name": "TriAgenics",
+   "legal": "TriAgenics, Inc.",
+   "city": "Redmond",
+   "state": "OR",
+   "site": "www.TriAgenics.com",
+   "founded": 2017,
+   "type": "Equity",
+   "security": "Series B-2 Preferred Stock",
+   "price": 3.5,
+   "minAmount": 19999,
+   "maxAmount": 4000003,
+   "deadline": "2027-03-16",
+   "platformRaw": "StartEngine Primary, LLC",
+   "platform": "StartEngine",
+   "fees": "7 - 13 percent",
+   "rev": 0,
+   "revPrior": 0,
+   "ni": -2242946,
+   "cash": 3045890,
+   "assets": 3246152,
+   "shortDebt": 160614,
+   "employees": 3,
+   "amended": false,
+   "filed": "2026-12-16",
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1732710/000173271026000003/",
+   "cik": 1732710,
+   "summary": "TriAgenics, based in Redmond, OR, is raising up to $4.0M by selling Series B-2 Preferred Stock at $3.50/share on StartEngine. The company reported no revenue for its most recent fiscal year.",
+   "flags": [
+    "Pre-revenue: no sales reported in the most recent fiscal year.",
+    "Issuer pays fees to StartEngine — see full fee disclosure."
+   ]
+  },
   {
    "sector": "Other",
    "name": "Fisher Wallace Laboratories",
@@ -311,39 +345,6 @@
    "flags": [
     "Cash on hand covers less than half the most recent annual loss.",
     "Issuer pays 6% of the amount raised to Vicinity."
-   ]
-  },
-  {
-   "sector": "Other",
-   "name": "BellX",
-   "legal": "BellX, Inc.",
-   "city": "Houston",
-   "state": "TX",
-   "site": "https://bellx.com",
-   "founded": 2022,
-   "type": "Equity",
-   "security": "Class A Common Stock",
-   "price": 0.35,
-   "minAmount": 74999.75,
-   "maxAmount": 1234999.85,
-   "deadline": "2027-03-30",
-   "platformRaw": "OpenDeal Portal LLC",
-   "platform": "Republic",
-   "fees": "Issuer shall pay the Intermediary a cash fee equal to the greater of $15,000.00 or 6% of amounts raised between $100,000.01 and $5,000,000.00 (with 0% on the first $100,000.00). Issuer has also paid a $7,500.00 non-refundable onboarding expense fee.",
-   "rev": 1567,
-   "revPrior": 0,
-   "ni": 44088,
-   "cash": 164,
-   "assets": 2363,
-   "shortDebt": 0,
-   "employees": 1,
-   "amended": false,
-   "filed": "2026-12-09",
-   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2160755/000216075526000001/",
-   "cik": 2160755,
-   "summary": "BellX, based in Houston, TX, is raising up to $1.2M by selling Class A Common Stock at $0.35/share on Republic. It reported $2K in revenue for its most recent fiscal year, with a net profit of $44K.",
-   "flags": [
-    "Issuer pays 6% of the amount raised to Republic."
    ]
   },
   {
@@ -1214,42 +1215,6 @@
     "Cash on hand covers less than half the most recent annual loss.",
     "Short-term debt ($12.7M) exceeds total assets ($260K).",
     "Issuer pays 8.5% of the amount raised plus setup/monthly fees to DealMaker."
-   ]
-  },
-  {
-   "sector": "Other",
-   "name": "Anomaly1",
-   "legal": "Anomaly1, LLC",
-   "city": "Huntersville",
-   "state": "NC",
-   "site": "https://entertheanomaly.com",
-   "founded": 2026,
-   "type": "Equity",
-   "security": "Film Financing Agreement",
-   "price": 1,
-   "minAmount": 50000,
-   "maxAmount": 124000,
-   "deadline": "2027-04-30",
-   "platformRaw": "Wefunder Portal LLC",
-   "platform": "Wefunder",
-   "fees": "6.9% of the offering amount upon a successful fundraise, and be entitled to reimbursement for out-of-pocket third party expenses it pays or incurs on behalf of the Issuer in connection with the offering.",
-   "rev": 0,
-   "revPrior": 0,
-   "ni": -20000,
-   "cash": 0,
-   "assets": 300769,
-   "shortDebt": 0,
-   "employees": 2,
-   "amended": false,
-   "filed": "2026-11-20",
-   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2164250/000216425026000001/",
-   "cik": 2164250,
-   "summary": "Anomaly1, based in Huntersville, NC, is raising up to $124K by selling Film Financing Agreement at $1.00/share on Wefunder. The company reported no revenue for its most recent fiscal year. Reported cash ($0) is below its annual loss ($20K), so this raise materially affects its runway.",
-   "flags": [
-    "Pre-revenue: no sales reported in the most recent fiscal year.",
-    "Cash on hand covers less than half the most recent annual loss.",
-    "Newly formed entity with little or no operating history.",
-    "Issuer pays 6.9% of the amount raised to Wefunder."
    ]
   },
   {
